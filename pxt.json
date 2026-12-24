@@ -1,0 +1,22 @@
+{
+    "name": "cmk-w26-junior",
+    "version": "0.1.0",
+    "description": "ClassmallKids Winter Camp 2026 Junior",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "custom.ts",
+        "icons.jres",
+        "README.md"
+    ],
+    "public": true,
+    "targetVersions": {
+        "targetId": "minecraft",
+        "target": "2.1.27"
+    },
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}
